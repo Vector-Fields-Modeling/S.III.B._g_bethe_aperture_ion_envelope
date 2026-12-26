@@ -15,7 +15,7 @@ The script renders a high-resolution dual-panel technical figure contrasting the
 
 * **Mathematical Foundations:** 
   * * Morin hollow anode ($x \geq 0$):* Parametric shell profile $r_{\text{ox}}(x) = \sqrt{a^{4/3} x^{2/3} - x^2}$ axially shifted to align the orifice plane at $x = 0$.
-  * *Rogowski Cathode Nozzle $\(x \leq -d\)$:* Conformal equipotential profile defined by $x(\phi) = \frac{s}{\pi}(\phi + e^\phi)$ and $r(\phi) = \frac{s}{\pi}(\frac{\pi}{2} + e^\phi)$ with separation scale $s = d = 1.6315\ \text{mm}$.
+  * *Rogowski Cathode Nozzle $(x \leq -d)$:* Conformal equipotential profile defined by $x(\phi) = \frac{s}{\pi}(\phi + e^\phi)$ and $r(\phi) = \frac{s}{\pi}(\frac{\pi}{2} + e^\phi)$ with separation scale $s = d = 1.6315\ \text{mm}$.
   * *Hyperboloid Beam Envelope:* Evaluates $(r / r_{\text{waist}})^2 - (x / x_0)^2 = 1$, matching the beam boundary to the Rogowski nozzle exit radius ($r_{\text{rog,base}} \approx 0.932\ \text{mm}$) at $x = -d$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Computes 600 anode profile points, 300 cathode conformal steps, and 500 axial beam envelope coordinates to generate an equal-aspect dual-panel vector-ready plot.
