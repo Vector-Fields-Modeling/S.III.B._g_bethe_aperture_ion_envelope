@@ -8,7 +8,7 @@ The script renders a high-resolution dual-panel technical figure contrasting the
 
 * **Macroscopic Inter-Electrode Coupling (Left Panel):** Displays the full axial domain ($x \in [-3.2, 10.8]\ \text{mm}$), illustrating the Rogowski cathode nozzle exit, the asymmetric hollow anode shell ($a = 10\ \text{mm}$), and beam expansion into the internal field-free plasma trapping cavity ($\vec{E} \approx 0$).
 * **Micrometric Gap & Bethe Aperture Zoom (Right Panel):** Focuses on the $d = 1.6315\ \text{mm}$ acceleration gap and Calbick lens focal plane at $P(0,0)$.
-* **Hyperboloid Ion Envelope ($W^+$ Space Charge):** Plots the one-sheet hyperboloid meridional boundary ($r_w = 0.135\ \text{mm}$), proving clearance inside the Morin orifice lip ($r_{\text{ori}} = 0.2154\ \text{mm}$).
+* **Hyperboloid Ion Envelope ($\text{W}^+$ Space Charge):** Plots the one-sheet hyperboloid meridional boundary ($r_w = 0.135\ \text{mm}$), proving clearance inside the Morin orifice lip ($r_{\text{ori}} = 0.2154\ \text{mm}$).
 * **Asymptotic Cone of Revolution:** Overlays the dashed conical asymptotes representing the theoretical zero space-charge repulsion limit.
 
 ## 🛠️ Technical Details & Specifications
