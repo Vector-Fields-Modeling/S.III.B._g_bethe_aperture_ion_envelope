@@ -1,6 +1,6 @@
 # Coupled Electrode Geometry and Hyperbolic $\text{W}^+$ Ion Beam Envelope
 
-This component implements the analytical geometric modeling of the **coupled Rogowski-Morin electrode assembly** and the **hyperbolic space-charge envelope** of a $W^+$ ion beam across a Bethe aperture. By solving the meridional hyperboloid trajectory across a $d = 1.6315\ \text{mm}$ inter-electrode gap, the model demonstrates clean beam focusing through the anode orifice ($r_{\text{waist}} < r_{\text{ori}}$), confirming aberration-free transmission without physical rim erosion.
+This component implements the analytical geometric modeling of the **coupled Rogowski-Morin electrode assembly** and the **hyperbolic space-charge envelope** of a $\text{W}^+$ ion beam across a Bethe aperture. By solving the meridional hyperboloid trajectory across a $d = 1.6315\ \text{mm}$ inter-electrode gap, the model demonstrates clean beam focusing through the anode orifice ($r_{\text{waist}} < r_{\text{ori}}$), confirming aberration-free transmission without physical rim erosion.
 
 ## 📊 Visual Output
 
